@@ -1,0 +1,7 @@
+      7 ConditionalsBoundaryMutator,KILLED
+      4 MathMutator,KILLED
+      1 RemoveConditionalMutator_EQUAL_ELSE,KILLED
+      1 RemoveConditionalMutator_EQUAL_IF,KILLED
+      7 RemoveConditionalMutator_ORDER_ELSE,KILLED
+      7 RemoveConditionalMutator_ORDER_IF,KILLED
+      4 returns.PrimitiveReturnsMutator,KILLED
